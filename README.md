@@ -1,12 +1,6 @@
-# Apibara Typescript Libraries
+# Starkstream TypeScript SDK
 
-This monorepo contains the Apibara TypeScript and JavaScript libraries for Starknet.
-
- - [`@apibara/protocol`](https://github.com/apibara/typescript-sdk/tree/main/packages/protocol): provides a client to connect to an Apibara stream.
- - [`@apibara/starknet`](https://github.com/apibara/typescript-sdk/tree/main/packages/starknet): provides types to parse StarkNet data.
-
-For more information, refer to each library's README file.
-
+Use `starkstream` to create and run Starknet indexers. The workspace also includes a [DNA client](packages/protocol) and [Starknet block and filter types](packages/starknet).
 
 ## Getting started
 
