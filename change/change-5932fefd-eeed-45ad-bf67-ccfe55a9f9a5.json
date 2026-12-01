@@ -1,0 +1,60 @@
+{
+  "changes": [
+    {
+      "type": "none",
+      "comment": "Rename the indexer package to @starkstream/indexer. Use the Starknet Sepolia stream URL for mock indexers.",
+      "packageName": "@starkstream/indexer",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream",
+      "packageName": "@starkstream/plugin-drizzle",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream",
+      "packageName": "@starkstream/plugin-health",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream",
+      "packageName": "@starkstream/plugin-mongo",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream",
+      "packageName": "@starkstream/plugin-sqlite",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream. Use chain-independent errors for RPC streams.",
+      "packageName": "@starkstream/protocol",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream",
+      "packageName": "@starkstream/starknet",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Rename the SDK packages and CLI to Starkstream. Scaffold Starknet indexers on mainnet, Sepolia, or a custom endpoint.",
+      "packageName": "starkstream",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    }
+  ]
+}
