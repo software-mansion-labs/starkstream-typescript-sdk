@@ -1,0 +1,25 @@
+{
+  "changes": [
+    {
+      "type": "none",
+      "comment": "Use the Starknet Sepolia stream URL for mock indexers.",
+      "packageName": "@apibara/indexer",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Use chain-independent errors for RPC streams.",
+      "packageName": "@apibara/protocol",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    },
+    {
+      "type": "none",
+      "comment": "Scaffold Starknet indexers on mainnet, Sepolia, or a custom endpoint.",
+      "packageName": "apibara",
+      "email": "maks.kowalski088@gmail.com",
+      "dependentChangeType": "none"
+    }
+  ]
+}
